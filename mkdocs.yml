@@ -40,6 +40,7 @@ markdown_extensions:
 
 nav:
   - 首页: index.md
+  - 文章年表: archive.md
   - 探秘设计模式:
       - 工厂模式的三种子模式: posts/factory-pattern.md
       - 单例模式 Singleton: posts/singleton-pattern.md
