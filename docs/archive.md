@@ -1,6 +1,6 @@
 # 文章年表
 
-按微信公众号「码农水哥」发表日期倒序收录，共 55 篇（2024-04-07 — 2026-10-21）。
+按微信公众号「码农水哥」发表日期倒序收录，共 54 篇（2024-04-07 — 2026-10-21），其中 53 篇已在本站同步全文。
 
 > 已在本站同步全文的文章以链接标注。
 
@@ -24,7 +24,7 @@
 | 2025-12-31 | [用N皇后问题跟2025 say goodbye！](posts/n-queens-goodbye-2025.md) |
 | 2025-02-06 | [教你一分钟本地部署DeepSeek！](posts/local-deepseek-deployment.md) |
 
-## 2024 年（45 篇）
+## 2024 年（44 篇）
 
 | 发表日期 | 文章 |
 | --- | --- |
@@ -64,10 +64,9 @@
 | 2024-04-17 | [浅谈 HTTP 协议：聊聊 HTTP/2 明文传输 h2c](posts/http2-h2c.md) |
 | 2024-04-16 | [浅谈 HTTP 协议：聊聊 HTTP/2 中的 TLS-ALPN](posts/http2-tls-alpn.md) |
 | 2024-04-15 | [浅谈 HTTP 协议：HTTPS - 增强了安全性的 HTTP](posts/https-security.md) |
-| 2024-04-14 | [浅谈 HTTP 协议：HTTP/2 和 HTTP/3](posts/http-1-0-1-1-2-3.md) |
 | 2024-04-13 | [抓包分析：HTTP/1.1 请求响应过程](posts/packet-capture-http11.md) |
 | 2024-04-13 | [浅谈 TCP 协议：TCP 的连接管理](posts/tcp-connection-management.md) |
-| 2024-04-12 | 水哥杂谈：说说 KISS |
+| 2024-04-12 | 水哥杂谈：说说 KISS（未同步全文） |
 | 2024-04-11 | [浅谈 Kubernetes：概念、组件和架构](posts/kubernetes-concepts-architecture.md) |
 | 2024-04-09 | [浅谈 TCP 协议：TCP 初步认识](posts/tcp-introduction.md) |
 | 2024-04-09 | [浅谈 HTTP 协议：HTTP/1.0 和 HTTP/1.1](posts/http-1-0-1-1-2-3.md) |

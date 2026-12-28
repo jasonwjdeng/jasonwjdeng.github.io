@@ -2,8 +2,8 @@ site_name: 码农水哥
 site_description: 代码如诗，你我皆为诗人 —— 软件开发技术与架构实践
 site_author: jasonwjdeng
 site_url: https://jasonwjdeng.github.io/
-repo_url: https://github.com/jasonwjdeng/jasonwjdeng.github.io
-repo_name: jasonwjdeng.github.io
+repo_url: https://github.com/jasonwjdeng
+repo_name: jasonwjdeng
 
 theme:
   name: material
@@ -40,68 +40,62 @@ markdown_extensions:
 
 nav:
   - 首页: index.md
-  - 文章年表: archive.md
-  - 探秘设计模式:
-      - 工厂模式的三种子模式: posts/factory-pattern.md
-      - 单例模式 Singleton: posts/singleton-pattern.md
-  - 浅谈 HTTP 协议:
-      - HTTP 协议的发展历史: posts/http-history.md
-      - HTTP/1.0/1.1/2/3: posts/http-1-0-1-1-2-3.md
-      - HTTPS - 增强了安全性的 HTTP: posts/https-security.md
-      - 聊聊 HTTP/2 中的 TLS-ALPN: posts/http2-tls-alpn.md
-      - 聊聊 HTTP/2 明文传输 h2c: posts/http2-h2c.md
-      - 聊聊 HTTP/2 prior knowledge: posts/http2-prior-knowledge.md
-  - 浅谈 TCP 协议:
-      - TCP 初步认识: posts/tcp-introduction.md
-      - TCP 的连接管理: posts/tcp-connection-management.md
-      - 拆解网络数据包: posts/tcp-packet-dissection.md
-  - 浅谈 Kubernetes:
-      - 概念、组件和架构: posts/kubernetes-concepts-architecture.md
-      - 外部数据包的生命周期: posts/kubernetes-external-data-path.md
-  - 探秘 JVM:
-      - 概念和数据类型: posts/jvm-concepts-and-data-types.md
-      - 内存结构: posts/jvm-memory-structure.md
-      - 垃圾收集器: posts/jvm-garbage-collectors.md
+  - 架构:
+      - 细说架构 解密 ZooKeeper 高可用之谜: posts/zookeeper-high-availability.md
+      - 细说架构 解密 Redis 高可用之谜: posts/redis-high-availability.md
+      - 细说架构 分布式系统设计与实践: posts/distributed-systems-design.md
+  - 软件开发:
+      - 浅谈 Cassandra 的 CQL 优化: posts/cassandra-cql-optimization.md
+      - 浅谈 Java 的 CompletableFuture 类（下）: posts/java-completablefuture-part2.md
+      - 浅谈 Java 的 CompletableFuture 类（上）: posts/java-completablefuture-part1.md
+      - Gradle: posts/toolbox-gradle.md
+      - 浅谈 Spring AOP：解锁面向切面编程的强大力量: posts/spring-aop.md
+      - 使用 Cucumber+JUnit5 做 Java 自动化测试: posts/cucumber-junit5-testing.md
+      - 微服务架构优化：利用 MDC 和 Trace ID 实现高可观测性: posts/mdc-trace-id-observability.md
+      - 性能调优实录：记一次缓存失效导致接口延迟飙升事件: posts/cache-failure-postmortem.md
+      - 对象引用类：强、软、弱、虚引用: posts/java-reference-types.md
+      - G1 收集器: posts/jvm-g1-collector.md
+      - 使用 Cucumber 做 Java 自动化测试: posts/cucumber-java-testing.md
+      - 关于 Java 虚拟线程的 Dos and Don'ts: posts/java-virtual-thread-dos-donts.md
+      - 简单比较 Java 虚拟线程和 goroutine: posts/java-virtual-thread-vs-goroutine.md
+      - 虚拟线程 Virtual Thread: posts/java-virtual-thread.md
+      - 动态代理: posts/java-dynamic-proxy.md
+      - 并行收集器: posts/jvm-parallel-collector.md
+      - 解密 HotSpot：用 VSCode 本地调试 OpenJDK: posts/hotspot-debug-vscode.md
       - 串行收集器: posts/jvm-serial-collector.md
       - 番外篇：当年那个消失的她……: posts/jvm-side-story-vanishing-her.md
-      - 并行收集器: posts/jvm-parallel-collector.md
-      - G1 收集器: posts/jvm-g1-collector.md
-  - 码农兵器谱:
-      - jclasslib: posts/toolbox-jclasslib.md
-      - Gradle: posts/toolbox-gradle.md
-  - 探秘 Java:
+      - 垃圾收集器: posts/jvm-garbage-collectors.md
       - 集合类概览: posts/java-collections-overview.md
-      - 动态代理: posts/java-dynamic-proxy.md
-      - 虚拟线程 Virtual Thread: posts/java-virtual-thread.md
-      - 对象引用类：强、软、弱、虚引用: posts/java-reference-types.md
-  - 细说架构:
-      - 分布式系统设计与实践: posts/distributed-systems-design.md
-      - 解密 Redis 高可用之谜: posts/redis-high-availability.md
-      - 解密 ZooKeeper 高可用之谜: posts/zookeeper-high-availability.md
-  - 水哥杂谈:
-      - 《高效能人士的七个习惯》: posts/essay-seven-habits.md
-      - 你的低成本爱好是什么？: posts/essay-low-cost-hobbies.md
-  - 编程随想:
-      - 当AI几秒钟写完一个功能，人类工程师还能做什么？: posts/ai-what-engineers-do.md
-      - AI 能写代码，但能成为一名真正的程序员吗？: posts/ai-code-real-programmer.md
-  - 其他文章:
+      - jclasslib: posts/toolbox-jclasslib.md
+      - 单例模式 Singleton: posts/singleton-pattern.md
+      - 内存结构: posts/jvm-memory-structure.md
+      - 概念和数据类型: posts/jvm-concepts-and-data-types.md
+      - 工厂模式的三种子模式: posts/factory-pattern.md
+  - 网络协议:
+      - 拆解网络数据包: posts/tcp-packet-dissection.md
+      - 聊聊 HTTP/2 prior knowledge: posts/http2-prior-knowledge.md
+      - 聊聊 HTTP/2 明文传输 h2c: posts/http2-h2c.md
+      - 聊聊 HTTP/2 中的 TLS-ALPN: posts/http2-tls-alpn.md
+      - HTTPS - 增强了安全性的 HTTP: posts/https-security.md
       - 抓包分析：HTTP/1.1 请求响应过程: posts/packet-capture-http11.md
-      - 解密 HotSpot：用 VSCode 本地调试 OpenJDK: posts/hotspot-debug-vscode.md
-      - 复活老笔记本：Debian 12 安装记: posts/debian12-on-old-laptop.md
-      - 简单比较 Java 虚拟线程和 goroutine: posts/java-virtual-thread-vs-goroutine.md
-      - 关于 Java 虚拟线程的 Dos and Don'ts: posts/java-virtual-thread-dos-donts.md
-      - 使用 Cucumber 做 Java 自动化测试: posts/cucumber-java-testing.md
-      - 使用 Cucumber+JUnit5 做 Java 自动化测试: posts/cucumber-junit5-testing.md
-      - 性能调优实录：记一次缓存失效导致接口延迟飙升事件: posts/cache-failure-postmortem.md
-      - 微服务架构优化：利用 MDC 和 Trace ID 实现高可观测性: posts/mdc-trace-id-observability.md
-      - 浅谈 Spring AOP：解锁面向切面编程的强大力量: posts/spring-aop.md
-      - 浅谈 Java 的 CompletableFuture 类（上）: posts/java-completablefuture-part1.md
-      - 浅谈 Java 的 CompletableFuture 类（下）: posts/java-completablefuture-part2.md
-      - 浅谈 Cassandra 的 CQL 优化: posts/cassandra-cql-optimization.md
-      - 教你一分钟本地部署 DeepSeek！: posts/local-deepseek-deployment.md
-      - 用 N 皇后问题跟 2025 say goodbye！: posts/n-queens-goodbye-2025.md
-      - 从 0 到 1：如何用 FastAPI+Vue3 打造个人股票分析工具: posts/fastapi-vue3-stock-tool.md
-      - 一次登录，处处通行——浅谈 Kerberos 协议: posts/kerberos-login-sso.md
-      - 你可以外包思考，但不能外包理解：AI 时代的反思: posts/outsource-thinking-not-understanding.md
-      - Unkown Unkowns——最危险的无知，是你不知道自己无知: posts/unknown-unknowns.md
+      - TCP 的连接管理: posts/tcp-connection-management.md
+      - TCP 初步认识: posts/tcp-introduction.md
+      - HTTP/1.0/1.1/2/3: posts/http-1-0-1-1-2-3.md
+      - HTTP 协议的发展历史: posts/http-history.md
+  - 云计算:
+      - Kubernetes 外部数据包的生命周期: posts/kubernetes-external-data-path.md
+      - Kubernetes 概念、组件和架构: posts/kubernetes-concepts-architecture.md
+  - 其他文章:
       - 一句话，一刻钟：这个插件是 deepseek-v4.1-flash-1017 写的: posts/deepseek-plugin-in-15min.md
+      - 编程随想 AI 能写代码，但能成为一名真正的程序员吗？: posts/ai-code-real-programmer.md
+      - Unkown Unkowns——最危险的无知，是你不知道自己无知: posts/unknown-unknowns.md
+      - 你可以外包思考，但不能外包理解：AI 时代的反思: posts/outsource-thinking-not-understanding.md
+      - 一次登录，处处通行——浅谈 Kerberos 协议: posts/kerberos-login-sso.md
+      - 编程随想 当AI几秒钟写完一个功能，人类工程师还能做什么？: posts/ai-what-engineers-do.md
+      - 从 0 到 1：如何用 FastAPI+Vue3 打造个人股票分析工具: posts/fastapi-vue3-stock-tool.md
+      - 水哥杂谈 你的低成本爱好是什么？: posts/essay-low-cost-hobbies.md
+      - 用 N 皇后问题跟 2025 say goodbye！: posts/n-queens-goodbye-2025.md
+      - 教你一分钟本地部署 DeepSeek！: posts/local-deepseek-deployment.md
+      - 水哥杂谈《高效能人士的七个习惯》: posts/essay-seven-habits.md
+      - 复活老笔记本：Debian 12 安装记: posts/debian12-on-old-laptop.md
+  - 文章年表: archive.md

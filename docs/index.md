@@ -6,32 +6,39 @@
 
 关注公众号：**码农水哥（manongshuige）**
 
-## 探秘设计模式
+## 最新文章
 
-### [工厂模式的三种子模式](posts/factory-pattern.md)
+### 2026-10-21 · [一句话，一刻钟：这个插件是 deepseek-v4.1-flash-1017 写的](posts/deepseek-plugin-in-15min.md)
 
-系列开篇：简单工厂、工厂方法、抽象工厂三种子模式的解析与 Java 示例。
+不到三十个字的需求，十几分钟让 AI 一版过写出一个中英对照翻译的浏览器插件。
 
-### [单例模式 Singleton](posts/singleton-pattern.md)
+### 2026-06-27 · [编程随想：AI 能写代码，但能成为一名真正的程序员吗？](posts/ai-code-real-programmer.md)
 
-系列第二篇：尽早加载、懒加载、同步方法、双检锁与静态内部类五种实现方式。
+几个月 AI 编程实操后的观察：AI 完美复刻了「写代码」的外在行为，但离真正的程序员还差得远。
+
+### 2026-06-11 · [Unkown Unkowns——最危险的无知，是你不知道自己无知](posts/unknown-unknowns.md)
+
+从 Mitchell Hashimoto 的 AI 实践聊到知识认知曲线：最危险的无知，是你不知道自己无知。
+
+### 2026-06-09 · [你可以外包思考，但不能外包理解 —— AI时代的反思](posts/outsource-thinking-not-understanding.md)
+
+思考可以外包，理解不能外包——Karpathy 这句话值得每个 AI 时代的学习者深思。
+
+### 2026-06-06 · [一次登录，处处通行——浅谈 “三头犬” Kerberos 协议](posts/kerberos-login-sso.md)
+
+希腊神话的三头犬看守冥界之门，Kerberos 协议守住「一次登录，处处通行」的单点认证。
 
 ## 系列导航
 
-- [浅谈 HTTP 协议](posts/http-history.md)（6 篇）：从 HTTP/1.0 到 HTTP/3 的演进细节
-- [浅谈 TCP 协议](posts/tcp-introduction.md)（3 篇）：连接管理与数据包拆解
-- [浅谈 Kubernetes](posts/kubernetes-concepts-architecture.md)（2 篇）：概念架构与外部数据包生命周期
-- [探秘 JVM](posts/jvm-concepts-and-data-types.md)（7 篇）：内存结构、垃圾收集器与收集器演进
-- [码农兵器谱](posts/toolbox-jclasslib.md)（2 篇）：jclasslib 与 Gradle
-- [探秘 Java](posts/java-collections-overview.md)（4 篇）：集合类、动态代理、虚拟线程与对象引用
-- [细说架构](posts/distributed-systems-design.md)（3 篇）：分布式系统设计与 Redis / ZooKeeper 高可用
-- [水哥杂谈](posts/essay-seven-habits.md)（2 篇）：读书与生活
-- [编程随想](posts/ai-what-engineers-do.md)（2 篇）：AI 时代工程师的思考
-- 其他 19 篇独立文章，见顶部导航「其他文章」或[文章年表](archive.md)
+- [架构](posts/distributed-systems-design.md)（3 篇）：分布式系统设计与 Redis / ZooKeeper 高可用
+- [软件开发](posts/factory-pattern.md)（26 篇）：设计模式、JVM、Java 进阶、测试与性能调优
+- [网络协议](posts/http-history.md)（10 篇）：HTTP / TCP 系列与抓包分析
+- [云计算](posts/kubernetes-concepts-architecture.md)（2 篇）：Kubernetes 概念架构与外部数据包生命周期
+- [其他文章](posts/essay-seven-habits.md)（12 篇）：杂谈随笔、工具实践与 AI 时代的思考
 
 ## 文章年表
 
-全部 53 篇已同步全文，完整发表清单见[文章年表](archive.md)，按发表日期倒序收录公众号文章（2024-04-07 — 2026-10-21）。
+公众号累计发表 54 篇文章，本站已同步 53 篇，完整发表清单见[文章年表](archive.md)，按发表日期倒序收录（2024-04-07 — 2026-10-21）。
 
 ---
 
