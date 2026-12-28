@@ -2,6 +2,7 @@
 title: 单例模式 Singleton
 series: 探秘设计模式
 order: 2
+date: 2024-04-22
 ---
 
 # 单例模式 Singleton
