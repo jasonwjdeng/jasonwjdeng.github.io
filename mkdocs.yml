@@ -1,0 +1,45 @@
+site_name: 码农水哥
+site_description: 代码如诗，你我皆为诗人 —— 软件开发技术与架构实践
+site_author: jasonwjdeng
+site_url: https://jasonwjdeng.github.io/
+repo_url: https://github.com/jasonwjdeng/jasonwjdeng.github.io
+repo_name: jasonwjdeng.github.io
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.highlight
+    - search.suggest
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: 切换到深色模式
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: 切换到浅色模式
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+
+nav:
+  - 首页: index.md
+  - 探秘设计模式:
+      - 工厂模式的三种子模式: posts/factory-pattern.md
+      - 单例模式 Singleton: posts/singleton-pattern.md
