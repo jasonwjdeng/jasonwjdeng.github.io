@@ -40,8 +40,10 @@ date: 2026-01-01
 
 ## 发布到 GitHub Pages
 
-1. 在 GitHub 创建同名公开仓库 `jasonwjdeng/jasonwjdeng.github.io`，把本目录推送到 `main`。
-2. 仓库 Settings → Pages → Build and deployment → Source 选 **GitHub Actions**。
-3. 推送后 `.github/workflows/deploy.yml` 自动构建并部署到 `https://jasonwjdeng.github.io/`。
+本仓库用 `master` 存源码、`gh-pages` 存构建后的静态 HTML：
+
+1. 在 GitHub 创建同名公开仓库 `jasonwjdeng/jasonwjdeng.github.io`，把本目录推送到 `master`。
+2. 在 GitHub Settings → Pages → Build and deployment → Source 选 **Deploy from a branch**，Branch 选 `gh-pages`、Folder 选 `/ (root)`，保存。
+3. 每次更新后在 `master` 上执行 `./deploy.sh`：构建到临时目录、加 `.nojekyll`，并以孤儿提交推送到 `gh-pages`。
 
 > 权限与限制：免费账号需公开仓库；每个账号仅 1 个用户站点；发布站点 ≤ 1 GB，带宽软限 100 GB/月，构建超时 10 分钟。
