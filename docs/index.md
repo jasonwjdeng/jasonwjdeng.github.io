@@ -8,6 +8,10 @@
 
 ## 最新文章
 
+### 2026-12-30 · [AI时代网络还有安全可言吗](posts/ai-era-network-security.md)
+
+从 Google 模型代码被盗聊到 AI 挖漏洞与 IAM：打败魔法的只能是魔法，但钥匙也得先管好。
+
 ### 2026-10-21 · [一句话，一刻钟：这个插件是 deepseek-v4.1-flash-1017 写的](posts/deepseek-plugin-in-15min.md)
 
 不到三十个字的需求，十几分钟让 AI 一版过写出一个中英对照翻译的浏览器插件。
@@ -34,12 +38,12 @@
 - [软件开发](posts/factory-pattern.md)（26 篇）：设计模式、JVM、Java 进阶、测试与性能调优
 - [网络协议](posts/http-history.md)（10 篇）：HTTP / TCP 系列与抓包分析
 - [云计算](posts/kubernetes-concepts-architecture.md)（2 篇）：Kubernetes 概念架构与外部数据包生命周期
-- [人工智能](posts/deepseek-plugin-in-15min.md)（5 篇）：AI 编程实践、DeepSeek 本地部署与 AI 时代思考
+- [人工智能](posts/ai-era-network-security.md)（6 篇）：AI 编程实践、DeepSeek 本地部署与 AI 时代思考
 - [其他文章](posts/essay-seven-habits.md)（7 篇）：杂谈随笔与工具实践
 
 ## 文章年表
 
-公众号累计发表 54 篇文章，本站已同步 53 篇，完整发表清单见[文章年表](archive.md)，按发表日期倒序收录（2024-04-07 — 2026-10-21）。
+公众号累计发表 55 篇文章，本站已同步 54 篇，完整发表清单见[文章年表](archive.md)，按发表日期倒序收录（2024-04-07 — 2026-12-30）。
 
 ---
 
