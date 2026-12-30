@@ -34,7 +34,8 @@
 - [软件开发](posts/factory-pattern.md)（26 篇）：设计模式、JVM、Java 进阶、测试与性能调优
 - [网络协议](posts/http-history.md)（10 篇）：HTTP / TCP 系列与抓包分析
 - [云计算](posts/kubernetes-concepts-architecture.md)（2 篇）：Kubernetes 概念架构与外部数据包生命周期
-- [其他文章](posts/essay-seven-habits.md)（12 篇）：杂谈随笔、工具实践与 AI 时代的思考
+- [人工智能](posts/deepseek-plugin-in-15min.md)（5 篇）：AI 编程实践、DeepSeek 本地部署与 AI 时代思考
+- [其他文章](posts/essay-seven-habits.md)（7 篇）：杂谈随笔与工具实践
 
 ## 文章年表
 
