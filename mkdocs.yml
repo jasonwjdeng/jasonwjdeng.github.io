@@ -98,6 +98,7 @@ nav:
       - 编程随想：当AI几秒钟写完一个功能，人类工程师还能做什么？: posts/ai-what-engineers-do.md
       - 教你一分钟本地部署DeepSeek！: posts/local-deepseek-deployment.md
   - 其他文章:
+      - 水哥杂谈：AI 时代，学生要培养什么能力？: posts/essay-ai-era-student-skills.md
       - Unkown Unkowns——最危险的无知，是你不知道自己无知: posts/unknown-unknowns.md
       - 一次登录，处处通行——浅谈 “三头犬” Kerberos 协议: posts/kerberos-login-sso.md
       - 从0到1：如何用FastAPI+Vue3打造个人股票分析工具: posts/fastapi-vue3-stock-tool.md

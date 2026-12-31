@@ -8,6 +8,10 @@
 
 ## 最新文章
 
+### 2027-01-01 · [水哥杂谈：AI 时代，学生要培养什么能力？](posts/essay-ai-era-student-skills.md)
+
+判断力、提问、自主性，再加上协作沟通与审美品味：AI 时代学生真正该培养的能力。
+
 ### 2026-12-31 · [抓包分析：看懂 LLM API 的字段与账单](posts/packet-capture-llm-api.md)
 
 用 curl 手搓两轮 Function Calling，拆开 LLM API 返回里的每个字段，讲清为什么对账只能按顶层 token。
@@ -43,11 +47,11 @@
 - [网络协议](posts/http-history.md)（10 篇）：HTTP / TCP 系列与抓包分析
 - [云计算](posts/kubernetes-concepts-architecture.md)（2 篇）：Kubernetes 概念架构与外部数据包生命周期
 - [人工智能](posts/packet-capture-llm-api.md)（7 篇）：AI 编程实践、LLM API 与账单、DeepSeek 本地部署与 AI 时代思考
-- [其他文章](posts/essay-seven-habits.md)（7 篇）：杂谈随笔与工具实践
+- [其他文章](posts/essay-ai-era-student-skills.md)（8 篇）：杂谈随笔与工具实践
 
 ## 文章年表
 
-公众号累计发表 56 篇文章，本站已同步 55 篇，完整发表清单见[文章年表](archive.md)，按发表日期倒序收录（2024-04-07 — 2026-12-31）。
+公众号累计发表 57 篇文章，本站已同步 56 篇，完整发表清单见[文章年表](archive.md)，按发表日期倒序收录（2024-04-07 — 2027-01-01）。
 
 ---
 
