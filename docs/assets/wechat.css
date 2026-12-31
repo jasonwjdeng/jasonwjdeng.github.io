@@ -1,0 +1,80 @@
+/*收紧右上角 GitHub 仓库入口两侧留白，避免固定宽度造成右侧空白*/
+@media screen and (min-width: 60em) {
+  [dir=ltr] .md-header__source {
+    margin-left: 0.4rem;
+  }
+
+  .md-header__source {
+    width: max-content;
+    max-width: 11.7rem;
+    padding-right: 0.4rem;
+  }
+
+  .md-source__repository {
+    max-width: none;
+  }
+}
+
+@media screen and (min-width: 76.25em) {
+  [dir=ltr] .md-header__source {
+    margin-left: 0.4rem;
+  }
+}
+
+.md-header__wechat {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-left: 0.2rem;
+}
+
+.md-header__wechat > .md-header__button {
+  padding: 0.4rem;
+  margin: 0.2rem;
+  border: 0;
+  background: transparent;
+  font: inherit;
+}
+
+.md-header__wechat-popover {
+  position: absolute;
+  top: 100%;
+  right: 0.2rem;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.8rem 0.8rem 0.6rem;
+  border-radius: 0.4rem;
+  background-color: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  box-shadow: 0 0.1rem 0.6rem #0003;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-0.25rem);
+  transition: opacity 0.2s, transform 0.2s, visibility 0.2s;
+  pointer-events: none;
+}
+
+.md-header__wechat:hover .md-header__wechat-popover,
+.md-header__wechat:focus-within .md-header__wechat-popover {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.md-header__wechat-popover img {
+  display: block;
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+}
+
+.md-header__wechat-popover p {
+  margin: 0.5rem 0 0;
+  font-size: 0.7rem;
+  line-height: 1.4;
+  text-align: center;
+  white-space: nowrap;
+}
