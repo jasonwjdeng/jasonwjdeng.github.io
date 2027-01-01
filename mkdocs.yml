@@ -90,6 +90,7 @@ nav:
       - 浅谈 Kubernetes 外部数据包的生命周期: posts/kubernetes-external-data-path.md
       - 浅谈 Kubernetes：概念、组件和架构: posts/kubernetes-concepts-architecture.md
   - 人工智能:
+      - AI 工程实践：token 减半，时间没减半: posts/ai-engineering-token-time.md
       - 抓包分析：看懂 LLM API 的字段与账单: posts/packet-capture-llm-api.md
       - AI时代网络还有安全可言吗: posts/ai-era-network-security.md
       - 一句话，一刻钟：这个插件是 deepseek-v4.1-flash-1017 写的: posts/deepseek-plugin-in-15min.md

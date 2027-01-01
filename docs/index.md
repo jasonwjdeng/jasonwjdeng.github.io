@@ -8,6 +8,10 @@
 
 ## 最新文章
 
+### 2027-01-02 · [AI 工程实践：token 减半，时间没减半](posts/ai-engineering-token-time.md)
+
+四轮实测 lean-team 技能改造：token 降了 49.3%、费用降了 37.4%，时间只降四分之一，省下来的和没省下来的分别在哪。
+
 ### 2027-01-01 · [水哥杂谈：AI 时代，学生要培养什么能力？](posts/essay-ai-era-student-skills.md)
 
 判断力、提问、自主性，再加上协作沟通与审美品味：AI 时代学生真正该培养的能力。
@@ -46,12 +50,12 @@
 - [软件开发](posts/factory-pattern.md)（26 篇）：设计模式、JVM、Java 进阶、测试与性能调优
 - [网络协议](posts/http-history.md)（10 篇）：HTTP / TCP 系列与抓包分析
 - [云计算](posts/kubernetes-concepts-architecture.md)（2 篇）：Kubernetes 概念架构与外部数据包生命周期
-- [人工智能](posts/packet-capture-llm-api.md)（7 篇）：AI 编程实践、LLM API 与账单、DeepSeek 本地部署与 AI 时代思考
+- [人工智能](posts/ai-engineering-token-time.md)（8 篇）：AI 工程实践、LLM API 与账单、DeepSeek 本地部署与 AI 时代思考
 - [其他文章](posts/essay-ai-era-student-skills.md)（8 篇）：杂谈随笔与工具实践
 
 ## 文章年表
 
-公众号累计发表 57 篇文章，本站已同步 56 篇，完整发表清单见[文章年表](archive.md)，按发表日期倒序收录（2024-04-07 — 2027-01-01）。
+公众号累计发表 58 篇文章，本站已同步 57 篇，完整发表清单见[文章年表](archive.md)，按发表日期倒序收录（2024-04-07 — 2027-01-02）。
 
 ---
 
